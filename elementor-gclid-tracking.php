@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Elementor GCLID Tracking
  * Description: Production-grade Google Click ID (GCLID) and UTM tracking for Elementor Pro Forms.
- * Plugin URI:  https://antigravity.dev
+ * Plugin URI:  https://github.com/Awais-Qarni/Elementor-GCLID-Tracking.git
  * Version:     1.0.0
  * Author:      Muhammad Awais
  * Author URI:  mailto:reachoutawais@gmail.com
